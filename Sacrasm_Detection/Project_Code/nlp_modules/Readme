@@ -1,0 +1,76 @@
+Structure of the project directory:
+
+sarcasm-detection-project/
+├── EDA.ipynb                    # Exploratory Data Analysis (EDA) 
+├── LightGBM_model.ipynb          # Implementation of the LightGBM 
+├── LSTM_glove_model.ipynb        # LSTM model using GloVe embeddings 
+├── RNN_LSTM_GRU_Models.ipynb     # Implementation of RNN, LSTM, GRU
+├── BERT_MODEL.ipynb              # BERT model for sarcasm detection 
+├── sarcasm_model/                # Pre-trained transformer model 
+├── sarcasm_model_lstm/           # Pre-trained LSTM model 
+├── requirements.txt              # List of required Python libraries 
+└── README.md                     # Project description 
+
+Setup and Installation
+To set up the sarcasm detection project and install all the necessary dependencies, follow these steps:
+
+1. Install Required Libraries
+Install the required libraries using pip. It is recommended to use a virtual environment for managing dependencies.
+
+Option 1: Using requirements.txt
+If the project includes a requirements.txt file (which lists all dependencies), install them by running the following command:
+
+pip install -r requirements.txt
+
+Option 2: Manually Installing Libraries
+Alternatively, install the necessary libraries individually:
+
+pip install streamlit transformers torch shap tensorflow lightgbm numpy matplotlib scikit-learn pickle-mixin transformers-interpret
+
+2. Download Pre-trained Models
+Download the pre-trained models (BERT and LSTM) and place them in the respective directories:
+
+Transformer (BERT) model should be saved in the ./sarcasm_model directory.
+LSTM model should be saved in the ./sarcasm_model_lstm directory.
+These models and tokenizers should be available from the project repository or need to be trained and saved before use.
+
+Running the Files
+1. EDA.ipynb
+Purpose: The notebook is meant for exploratory data analysis, where the dataset will be explored, preprocessed (cleaning of text, tokenization, feature extraction), and visualized to show the distribution of sarcastic versus non-sarcastic sentences.
+
+How to Run:
+Open the EDA.ipynb notebook in Jupyter Notebook or Google Colab.
+Run each cell to explore and perform preprocessing on the dataset.
+The output will provide insight into the data, including word clouds and bar plots.
+
+2. LightGBM Model (LightGBM_model.ipynb)
+Purpose: This notebook implements the LightGBM model for sarcasm detection using traditional machine learning features such as TF-IDF or Bag-of-Words.
+
+How to Run:
+Open the notebook LightGBM_model.ipynb in Jupyter Notebook or Google Colab.
+Run each cell to train the LightGBM model.
+The notebook will output the model accuracy, confusion matrix, and classification report to evaluate the model's performance.
+
+3. LSTM with GloVe Embeddings (LSTM_glove_model.ipynb)
+Purpose: This notebook makes the use of LSTM models for sarcasm detection along with using GloVe embeddings. These models are quite effective at processing sequential data and understanding long-range relations in text.
+
+How to Run:
+Open the notebook named LSTM_glove_model.ipynb in Jupyter Notebook or Google Colab.
+Run the cells for loading the LSTM model, tokenizing the input text, and training.
+Make necessary evaluations of performance and plot the results.
+
+4. RNN, LSTM and GRU Models (RNN_LSTM_GRU_Models.ipynb)
+Purpose: This notebook contains implementations for three different sequential models - RNN, LSTM, and GRU-for sarcasm detection.
+
+How to Run:
+Open the notebook RNN_LSTM_GRU_Models.ipynb in Jupyter Notebook or Google Colab.
+Run the cells to train and evaluate the models.
+The notebook compares the performance of RNN, LSTM, and GRU on the basis of accuracy versus processing time.
+
+5. BERT Model (BERT_MODEL.ipynb)
+The purpose of this notebook is to implement a BERT model for sarcasm detection. The best performance among all models was obtained because BERT was able to capture the deep contextual relationships in the text.
+
+How to Run:
+Open the notebook BERT_MODEL.ipynb in Jupyter Notebook or Google Colab.
+Run the cells to load the pre-trained BERT model and tokenizer and process input text for prediction.
+The accuracy, confusion matrix, and classification report will be the output from the notebook.
